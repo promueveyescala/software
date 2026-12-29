@@ -146,6 +146,13 @@ input:focus,button:focus-visible,a:focus-visible{outline:2px solid #f3ead8;outli
 <section style="max-width: 1120px; margin: 0 auto; padding: clamp(24px, 5vw, 56px) clamp(20px, 5vw, 48px) clamp(56px, 8vw, 96px); display: flex; flex-direction: column; gap: 24px">
 <div style="font-size: 14px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: {{accent}}">Blog</div>
 <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(34px, 6vw, 56px); line-height: 1.05; max-width: 820px; color: #f3ead8">Ideas para que tus promociones sí dejen ganancia</h1>
+<button type="button" onClick="{{ openPost6 }}" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; box-sizing: border-box; width: 100%; background: #221e18; border: 1px solid #3a342a; border-radius: 18px; padding: 16px; text-align: left; color: #f3ead8; font-family: 'Inter', sans-serif; cursor: pointer">
+<span style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; padding: 8px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(24px, 3vw, 32px); line-height: 1.15">Barberías: cómo vender más productos con un solo cupón en el mostrador</span>
+<span style="font-size: 16px; line-height: 1.6; color: #cfc3aa">Une el servicio y el producto en un solo combo y muévelo con un cupón físico y digital con código de canje.</span>
+<span style="font-weight: 700; color: {{accent}}">Leer artículo →</span>
+</span>
+</button>
 <button type="button" onClick="{{ openPost }}" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; box-sizing: border-box; width: 100%; background: #221e18; border: 1px solid #3a342a; border-radius: 18px; padding: 16px; text-align: left; color: #f3ead8; font-family: 'Inter', sans-serif; cursor: pointer">
 <img src="/_blob/120a1b887339d65ae22f25b6da4f48cc" alt="Una mano llena de tickets y dinero frente a una mano vacía con $0" style="flex: 1 1 320px; min-width: 0; max-width: 100%; border-radius: 12px; display: block">
 <span style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; padding: 8px">
@@ -183,6 +190,42 @@ input:focus,button:focus-visible,a:focus-visible{outline:2px solid #f3ead8;outli
 </span>
 </button>
 </section>
+</sc-if>
+
+<sc-if value="{{ showPost6 }}" hint-placeholder-val="{{ false }}">
+<article class="post" style="max-width: 760px; margin: 0 auto; padding: clamp(24px, 5vw, 56px) clamp(20px, 5vw, 48px) clamp(56px, 8vw, 96px); display: flex; flex-direction: column; gap: 20px">
+<button type="button" onClick="{{ goBlog }}" style="align-self: flex-start; background: none; border: 0; padding: 0; color: #d9cdb4; font: 15px 'Inter', sans-serif; cursor: pointer">← Volver al blog</button>
+<h1>Barberías: cómo vender más productos con un solo cupón en el mostrador</h1>
+<p>La mayoría de los dueños de barberías cometen el mismo error cuando quieren subir sus ingresos: ponen una repisa llena de productos junto a la caja y esperan a que el cliente los pida.</p>
+<p>El problema es que un cliente que acaba de sentarse para un corte o un perfilado de barba no siempre sabe qué producto necesita ni quiere sentir que le están “vendiendo de más”. Por eso, las latas de cera y los frascos de aceite terminan acumulando polvo en el mostrador.</p>
+<p>La solución no es dar un descuento del 20% ni regalar tu trabajo. Es empaquetar el servicio y el producto dentro de un mismo combo y moverlo con un cupón físico + digital con código de canje.</p>
+<h3>Errores comunes que puedes erradicar</h3>
+<p>La mayoría de los negocios locales ponen sus productos junto a la caja y esperan a que el cliente los pida. Cuando un barbero pregunta “¿Te llevas un aceite?”, la respuesta automática suele ser “No, gracias”.</p>
+<p>Pero cuando tu marca educa a través de una oferta visual clara, la conversación cambia:</p>
+<ul>
+<li><b>Si el cliente busca un corte de barba limpio y con forma:</b> el problema suele ser la resequedad y el vello rebelde. El aceite para barba (beard oil) hidrata la piel y suaviza el vello desde la base, mientras que la cera para bigote (mustache wax) fija la estructura y mantiene el bigote lejos del labio.</li>
+<li>En lugar de venderlos por separado, únelos al servicio (un corte de barba personalizado) y convierte una visita normal en un ticket más alto.</li>
+</ul>
+<p>Cuando presentas cada cosa por separado, el cliente solo piensa en cuánto va a gastar. Cuando lo educas con un Combo Especial, entiende qué problema le resuelves y percibe mucho más valor en una sola visita.</p>
+<h3>¿Quiénes somos y qué hacemos?</h3>
+<p>En Promueve &amp; Escala nos encargamos de transformar lo que ya conoces de tu negocio en una promoción real, lista para vender en tu mostrador:</p>
+<ul>
+<li><b>Entendemos tu producto y la demanda de tus clientes:</b> Tú nos cuentas verbalmente qué productos tienes en stock, qué problemas resuelven y qué buscas mover, o simplemente nos pasas tu tabla de información. A partir de ahí, nos sentamos a entender tu oferta.</li>
+<li><b>Diseñamos una oferta que educa visualmente:</b> Con esos datos creamos el diseño de tu promoción listo para mostrador (impreso en cartulina, como un material entregable físico que tus clientes sí conservan) y su versión digital para redes, mostrando el combo exacto (por ejemplo, corte de barba custom + mustache wax + beard oil).</li>
+<li><b>Instalamos Tu negocio Scanner como parte del plan:</b> Además del diseño y los cupones impresos, instalamos en tu local nuestra herramienta Tu negocio Scanner, dedicada a escanear y canjear los cupones al instante. Así sabes con datos reales qué productos se están moviendo y qué acabados te piden más.</li>
+</ul>
+<h3>¿Qué es Tu negocio Scanner?</h3>
+<p>Es nuestra herramienta de canje pensada para negocios locales que quieren resultados reales sin complicarse con la tecnología. Tú pasas a ser dueño 100% de esta herramienta. Funciona desde el teléfono o dispositivo de tu mostrador y se dedica únicamente a escanear y validar los códigos de tus cupones en segundos, ya sean físicos (impresos en cartulina) o digitales.</p>
+<ul>
+<li><b>Cero fricción para tu cliente:</b> No tiene que descargar ninguna app, crear cuentas ni dejar su correo. Solo entrega su cupón y listo.</li>
+<li><b>Control real para tu negocio:</b> Cada vez que escaneas un código, queda registrado el canje. Así sabes con exactitud cuántos combos se vendieron, qué productos de tu stock se movieron y si tu promoción realmente funcionó.</li>
+<li><b>Parte del plan:</b> No tienes que buscar ni configurar software aparte; nosotros la instalamos en tu local junto con el diseño y la entrega de tus cupones.</li>
+</ul>
+<div style="margin-top: 16px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; box-sizing: border-box; background: #221e18; border: 2px solid {{accent}}; border-radius: 18px; padding: 24px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; color: #f3ead8">¿Listo para imprimir tus cupones?</div>
+<button type="button" onClick="{{ start }}" style="min-height: 52px; padding: 0 32px; border-radius: 12px; border: 0; background: {{accent}}; color: #1a1814; font: 700 16px 'Inter', sans-serif; cursor: pointer">Comenzar</button>
+</div>
+</article>
 </sc-if>
 
 <sc-if value="{{ showPost }}" hint-placeholder-val="{{ false }}">
@@ -879,11 +922,12 @@ class Component extends DCLogic {
     ];
     if (toolLine) receipt.splice(8, 0, { k: 'Herramienta', v: toolLine });
     return {
-      mailTried: !!s.mailTried, showHome: view === 'home', showWizard: view === 'wizard', showBlog: view === 'blog', showCatalog: view === 'catalog', catChips, catItems, catBackText: fromWizard ? '← Volver a mi pedido' : '← Volver al inicio', catBack: () => { if (fromWizard) { this.setState({ view: 'wizard' }); try { window.scrollTo(0, 0); } catch (e) {} } else { goHome(); } }, goCatalog: () => { this.setState({ view: 'catalog', catFilter: 'all', catFrom: 'home' }); try { window.scrollTo(0, 0); } catch (e) {} }, showPost: view === 'post', showPost2: view === 'post2', showPost3: view === 'post3', showPost4: view === 'post4', showPost5: view === 'post5', showNav: view !== 'wizard',
+      mailTried: !!s.mailTried, showHome: view === 'home', showWizard: view === 'wizard', showBlog: view === 'blog', showCatalog: view === 'catalog', catChips, catItems, catBackText: fromWizard ? '← Volver a mi pedido' : '← Volver al inicio', catBack: () => { if (fromWizard) { this.setState({ view: 'wizard' }); try { window.scrollTo(0, 0); } catch (e) {} } else { goHome(); } }, goCatalog: () => { this.setState({ view: 'catalog', catFilter: 'all', catFrom: 'home' }); try { window.scrollTo(0, 0); } catch (e) {} }, showPost: view === 'post', showPost6: view === 'post6', showPost2: view === 'post2', showPost3: view === 'post3', showPost4: view === 'post4', showPost5: view === 'post5', showNav: view !== 'wizard',
       step0: step === 0, step1: step === 1, stepOffer: step === 6, stepStyle: step === 3, step2: step === 2, step3: step === 4, step4: step === 5 || step === 7,
       p1: step >= 1 ? accent : '#3a342a', p2: step >= 2 ? accent : '#3a342a', p3: step >= 3 ? accent : '#3a342a', p4: step >= 4 ? accent : '#3a342a', p5: step >= 5 ? accent : '#3a342a', p6: step >= 6 ? accent : '#3a342a', p7: step >= 7 ? accent : '#3a342a',
       start: () => go(0), goHome,
       goBlog: () => { this.setState({ view: 'blog' }); try { window.scrollTo(0, 0); } catch (e) {} },
+      openPost6: () => { this.setState({ view: 'post6' }); try { window.scrollTo(0, 0); } catch (e) {} },
       openPost: () => { this.setState({ view: 'post' }); try { window.scrollTo(0, 0); } catch (e) {} },
       openPost2: () => { this.setState({ view: 'post2' }); try { window.scrollTo(0, 0); } catch (e) {} },
       openPost3: () => { this.setState({ view: 'post3' }); try { window.scrollTo(0, 0); } catch (e) {} },
